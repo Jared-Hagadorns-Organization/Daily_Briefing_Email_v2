@@ -8928,5 +8928,60 @@
         }
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "picks": [
+      {
+        "ticker": "SKYD",
+        "factor_summary": {
+          "momentum_5d_pct": 8.62,
+          "volume_ratio_vs_20d": 2.42,
+          "distance_from_52w_high_pct": -50.01,
+          "rsi_14": 69.0,
+          "composite_score": 6.27
+        }
+      },
+      {
+        "ticker": "CPRT",
+        "factor_summary": {
+          "momentum_5d_pct": 15.05,
+          "volume_ratio_vs_20d": 1.53,
+          "distance_from_52w_high_pct": -23.09,
+          "rsi_14": 54.6,
+          "composite_score": 4.92
+        }
+      },
+      {
+        "ticker": "ADBE",
+        "factor_summary": {
+          "momentum_5d_pct": -6.33,
+          "volume_ratio_vs_20d": 3.56,
+          "distance_from_52w_high_pct": -42.94,
+          "rsi_14": 36.4,
+          "composite_score": 4.68
+        }
+      },
+      {
+        "ticker": "APP",
+        "factor_summary": {
+          "momentum_5d_pct": 9.37,
+          "volume_ratio_vs_20d": 1.24,
+          "distance_from_52w_high_pct": -40.24,
+          "rsi_14": 64.4,
+          "composite_score": 4.05
+        }
+      },
+      {
+        "ticker": "INTU",
+        "factor_summary": {
+          "momentum_5d_pct": 2.5,
+          "volume_ratio_vs_20d": 1.22,
+          "distance_from_52w_high_pct": -58.13,
+          "rsi_14": 33.1,
+          "composite_score": 4.02
+        }
+      }
+    ]
   }
 ]
