@@ -8983,5 +8983,60 @@
         }
       }
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "picks": [
+      {
+        "ticker": "APP",
+        "factor_summary": {
+          "momentum_5d_pct": 15.75,
+          "volume_ratio_vs_20d": 0.99,
+          "distance_from_52w_high_pct": -38.86,
+          "rsi_14": 77.1,
+          "composite_score": 5.19
+        }
+      },
+      {
+        "ticker": "CHTR",
+        "factor_summary": {
+          "momentum_5d_pct": 16.95,
+          "volume_ratio_vs_20d": 0.96,
+          "distance_from_52w_high_pct": -29.18,
+          "rsi_14": 78.8,
+          "composite_score": 4.99
+        }
+      },
+      {
+        "ticker": "HONA",
+        "factor_summary": {
+          "momentum_5d_pct": -1.76,
+          "volume_ratio_vs_20d": 5.03,
+          "distance_from_52w_high_pct": -39.84,
+          "rsi_14": 59.2,
+          "composite_score": 4.8
+        }
+      },
+      {
+        "ticker": "SKYD",
+        "factor_summary": {
+          "momentum_5d_pct": 10.14,
+          "volume_ratio_vs_20d": 1.31,
+          "distance_from_52w_high_pct": -48.6,
+          "rsi_14": 77.9,
+          "composite_score": 4.65
+        }
+      },
+      {
+        "ticker": "AVGO",
+        "factor_summary": {
+          "momentum_5d_pct": 10.6,
+          "volume_ratio_vs_20d": 1.84,
+          "distance_from_52w_high_pct": -26.91,
+          "rsi_14": 66.3,
+          "composite_score": 4.21
+        }
+      }
+    ]
   }
 ]
