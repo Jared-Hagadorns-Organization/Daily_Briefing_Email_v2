@@ -9038,5 +9038,60 @@
         }
       }
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "picks": [
+      {
+        "ticker": "SKYD",
+        "factor_summary": {
+          "momentum_5d_pct": 20.19,
+          "volume_ratio_vs_20d": 2.59,
+          "distance_from_52w_high_pct": -43.65,
+          "rsi_14": 83.7,
+          "composite_score": 9.02
+        }
+      },
+      {
+        "ticker": "ORCL",
+        "factor_summary": {
+          "momentum_5d_pct": 4.01,
+          "volume_ratio_vs_20d": 2.21,
+          "distance_from_52w_high_pct": -59.98,
+          "rsi_14": 32.0,
+          "composite_score": 5.71
+        }
+      },
+      {
+        "ticker": "APP",
+        "factor_summary": {
+          "momentum_5d_pct": 11.02,
+          "volume_ratio_vs_20d": 1.2,
+          "distance_from_52w_high_pct": -41.12,
+          "rsi_14": 66.5,
+          "composite_score": 4.78
+        }
+      },
+      {
+        "ticker": "SNPS",
+        "factor_summary": {
+          "momentum_5d_pct": 13.42,
+          "volume_ratio_vs_20d": 1.53,
+          "distance_from_52w_high_pct": -15.15,
+          "rsi_14": 57.1,
+          "composite_score": 4.6
+        }
+      },
+      {
+        "ticker": "CPRT",
+        "factor_summary": {
+          "momentum_5d_pct": 14.37,
+          "volume_ratio_vs_20d": 1.14,
+          "distance_from_52w_high_pct": -21.23,
+          "rsi_14": 54.6,
+          "composite_score": 4.59
+        }
+      }
+    ]
   }
 ]
