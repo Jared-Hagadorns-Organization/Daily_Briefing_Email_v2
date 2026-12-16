@@ -9093,5 +9093,60 @@
         }
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "picks": [
+      {
+        "ticker": "JBL",
+        "factor_summary": {
+          "momentum_5d_pct": 12.18,
+          "volume_ratio_vs_20d": 2.06,
+          "distance_from_52w_high_pct": -30.09,
+          "rsi_14": 69.1,
+          "composite_score": 9.62
+        }
+      },
+      {
+        "ticker": "SKYD",
+        "factor_summary": {
+          "momentum_5d_pct": 19.61,
+          "volume_ratio_vs_20d": 0.53,
+          "distance_from_52w_high_pct": -43.26,
+          "rsi_14": 80.3,
+          "composite_score": 7.19
+        }
+      },
+      {
+        "ticker": "ORCL",
+        "factor_summary": {
+          "momentum_5d_pct": 8.84,
+          "volume_ratio_vs_20d": 0.89,
+          "distance_from_52w_high_pct": -56.11,
+          "rsi_14": 55.0,
+          "composite_score": 6.41
+        }
+      },
+      {
+        "ticker": "FLEX",
+        "factor_summary": {
+          "momentum_5d_pct": 10.82,
+          "volume_ratio_vs_20d": 0.78,
+          "distance_from_52w_high_pct": -51.0,
+          "rsi_14": 62.9,
+          "composite_score": 6.3
+        }
+      },
+      {
+        "ticker": "FICO",
+        "factor_summary": {
+          "momentum_5d_pct": 1.88,
+          "volume_ratio_vs_20d": 0.9,
+          "distance_from_52w_high_pct": -63.44,
+          "rsi_14": 37.4,
+          "composite_score": 5.15
+        }
+      }
+    ]
   }
 ]
