@@ -9313,5 +9313,60 @@
         }
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "picks": [
+      {
+        "ticker": "SMCI",
+        "factor_summary": {
+          "momentum_5d_pct": 20.37,
+          "volume_ratio_vs_20d": 0.07,
+          "distance_from_52w_high_pct": -49.4,
+          "rsi_14": 49.3,
+          "composite_score": 5.8
+        }
+      },
+      {
+        "ticker": "JBL",
+        "factor_summary": {
+          "momentum_5d_pct": 27.57,
+          "volume_ratio_vs_20d": 0.04,
+          "distance_from_52w_high_pct": -21.37,
+          "rsi_14": 68.2,
+          "composite_score": 5.72
+        }
+      },
+      {
+        "ticker": "NVDA",
+        "factor_summary": {
+          "momentum_5d_pct": 13.24,
+          "volume_ratio_vs_20d": 0.13,
+          "distance_from_52w_high_pct": -43.48,
+          "rsi_14": 38.2,
+          "composite_score": 4.85
+        }
+      },
+      {
+        "ticker": "P",
+        "factor_summary": {
+          "momentum_5d_pct": 23.54,
+          "volume_ratio_vs_20d": 0.06,
+          "distance_from_52w_high_pct": -14.77,
+          "rsi_14": 66.5,
+          "composite_score": 4.73
+        }
+      },
+      {
+        "ticker": "RDDT",
+        "factor_summary": {
+          "momentum_5d_pct": 15.45,
+          "volume_ratio_vs_20d": 0.05,
+          "distance_from_52w_high_pct": -57.17,
+          "rsi_14": 74.1,
+          "composite_score": 4.7
+        }
+      }
+    ]
   }
 ]
