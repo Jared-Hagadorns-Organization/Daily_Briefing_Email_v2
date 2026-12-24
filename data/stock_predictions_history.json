@@ -9383,5 +9383,60 @@
         }
       }
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "picks": [
+      {
+        "ticker": "COIN",
+        "factor_summary": {
+          "momentum_5d_pct": 8.58,
+          "volume_ratio_vs_20d": 0.05,
+          "distance_from_52w_high_pct": -60.59,
+          "rsi_14": 59.3,
+          "composite_score": 7.01
+        }
+      },
+      {
+        "ticker": "HOOD",
+        "factor_summary": {
+          "momentum_5d_pct": 7.77,
+          "volume_ratio_vs_20d": 0.06,
+          "distance_from_52w_high_pct": -37.41,
+          "rsi_14": 65.1,
+          "composite_score": 6.36
+        }
+      },
+      {
+        "ticker": "RDDT",
+        "factor_summary": {
+          "momentum_5d_pct": 14.63,
+          "volume_ratio_vs_20d": 0.01,
+          "distance_from_52w_high_pct": -55.5,
+          "rsi_14": 82.3,
+          "composite_score": 5.77
+        }
+      },
+      {
+        "ticker": "SMCI",
+        "factor_summary": {
+          "momentum_5d_pct": 7.47,
+          "volume_ratio_vs_20d": 0.02,
+          "distance_from_52w_high_pct": -45.51,
+          "rsi_14": 60.2,
+          "composite_score": 3.58
+        }
+      },
+      {
+        "ticker": "BE",
+        "factor_summary": {
+          "momentum_5d_pct": 3.12,
+          "volume_ratio_vs_20d": 0.02,
+          "distance_from_52w_high_pct": -36.73,
+          "rsi_14": 51.6,
+          "composite_score": 2.28
+        }
+      }
+    ]
   }
 ]
