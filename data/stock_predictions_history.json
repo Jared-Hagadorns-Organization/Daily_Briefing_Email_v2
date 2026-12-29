@@ -9548,5 +9548,60 @@
         }
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "picks": [
+      {
+        "ticker": "LULU",
+        "factor_summary": {
+          "momentum_5d_pct": 9.41,
+          "volume_ratio_vs_20d": 0.09,
+          "distance_from_52w_high_pct": -54.42,
+          "rsi_14": 53.8,
+          "composite_score": 5.23
+        }
+      },
+      {
+        "ticker": "NKE",
+        "factor_summary": {
+          "momentum_5d_pct": 4.14,
+          "volume_ratio_vs_20d": 0.15,
+          "distance_from_52w_high_pct": -47.18,
+          "rsi_14": 46.0,
+          "composite_score": 3.74
+        }
+      },
+      {
+        "ticker": "GNRC",
+        "factor_summary": {
+          "momentum_5d_pct": 5.64,
+          "volume_ratio_vs_20d": 0.2,
+          "distance_from_52w_high_pct": -18.35,
+          "rsi_14": 65.5,
+          "composite_score": 3.72
+        }
+      },
+      {
+        "ticker": "TPR",
+        "factor_summary": {
+          "momentum_5d_pct": 7.24,
+          "volume_ratio_vs_20d": 0.16,
+          "distance_from_52w_high_pct": -19.28,
+          "rsi_14": 64.6,
+          "composite_score": 3.72
+        }
+      },
+      {
+        "ticker": "IP",
+        "factor_summary": {
+          "momentum_5d_pct": 6.73,
+          "volume_ratio_vs_20d": 0.07,
+          "distance_from_52w_high_pct": -34.63,
+          "rsi_14": 50.1,
+          "composite_score": 2.96
+        }
+      }
+    ]
   }
 ]
